@@ -22,8 +22,8 @@
 ## 写过的书
 
 <p>
-  <a href="https://weread.qq.com/book-detail?type=1&v=fec32020813abbde4g0147fb"><img src="assets/ai-field-engineer.jpg" height="200" alt="AI 现场工程师"></a>
   <a href="https://weread.qq.com/book-detail?type=1&v=ef132220813abb7feg017cce"><img src="assets/right-call.jpg" height="200" alt="做对判断"></a>
+  <a href="https://weread.qq.com/book-detail?type=1&v=fec32020813abbde4g0147fb"><img src="assets/ai-field-engineer.jpg" height="200" alt="AI 现场工程师"></a>
   <a href="https://weread.qq.com/book-detail?type=1&v=98232580813abc5c0g01326c"><img src="assets/stand-at-both-ends.jpg" height="200" alt="往两头站"></a>
   <a href="https://weread.qq.com/book-detail?type=1&v=28132b70813abc2a8g013a3e"><img src="assets/one-person-cloud.jpg" height="200" alt="一个人的云"></a>
   <a href="https://item.jd.com/13093755.html"><img src="assets/b2b-product.jpg" height="200" alt="B 端产品设计与运营实战"></a>
@@ -31,8 +31,8 @@
 
 | 书 | 讲什么 |
 |---|---|
-| [《AI 现场工程师：从客户问题到可运行系统》](https://weread.qq.com/book-detail?type=1&v=fec32020813abbde4g0147fb) | FDE 怎样进入客户现场，把一个模糊的问题推进成能持续运行的系统 |
 | [《做对判断：AI 产品从 0 到 1》](https://weread.qq.com/book-detail?type=1&v=ef132220813abb7feg017cce) | 一个 AI 场景该不该做，用什么技术做，做到什么程度 |
+| [《AI 现场工程师：从客户问题到可运行系统》](https://weread.qq.com/book-detail?type=1&v=fec32020813abbde4g0147fb) | FDE 怎样进入客户现场，把一个模糊的问题推进成能持续运行的系统 |
 | [《往两头站》](https://weread.qq.com/book-detail?type=1&v=98232580813abc5c0g01326c) | AI 接走中间那一大段以后，普通人的危机和出路 |
 | [《一个人的云：用 Cloudflare 做一款出海产品》](https://weread.qq.com/book-detail?type=1&v=28132b70813abc2a8g013a3e) | 一个人怎样把前端、后端、数据和大模型推理放进同一个账号 |
 | [《B 端产品设计与运营实战》](https://item.jd.com/13093755.html) | 商业模式、产品设计、运营增长，三件事放在一起讲 |
