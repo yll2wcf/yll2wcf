@@ -1,0 +1,28 @@
+# 每天从 520wcf.com 的 RSS 取最新文章，更新 README 里“最近写的”那一段。
+name: 更新最近文章
+
+on:
+  schedule:
+    - cron: "17 1 * * *" # 每天北京时间 9:17
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 取最新文章
+        run: python3 scripts/update_posts.py
+      - name: 有变化就提交
+        run: |
+          if git diff --quiet README.md; then
+            echo "没有变化"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "更新最近文章"
+          git push
