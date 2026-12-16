@@ -9,12 +9,12 @@
 ## 最近写的
 
 <!-- posts:start -->
+- [七条答对只有一条能验收，Agent 评估到底在评什么](https://520wcf.com/posts/agent-evals-twelve-labs/) · 2026-12-16
 - [听完一场 AI Coding 沙龙，我记住了两部手机](https://520wcf.com/posts/after-ai-writes-the-code/) · 2026-12-14
 - [AI 写的东西你越来越挑不出错，这才是最该慌的事](https://520wcf.com/posts/cannot-find-ai-mistakes/) · 2026-11-24
 - [四十个人的项目，现在四个人就交付了](https://520wcf.com/posts/forty-people-to-four/) · 2026-11-24
 - [拼命学 AI 工具的人，为什么越学越迷茫](https://520wcf.com/posts/learning-ai-tools-more-lost/) · 2026-11-24
 - [被资本捧上天的本体论，说白了就是给 AI 画一张公司地图](https://520wcf.com/posts/palantir-ontology/) · 2026-11-19
-- [别再对 AI 说"你是一位专家"了](https://520wcf.com/posts/stop-saying-you-are-an-expert/) · 2026-11-09
 <!-- posts:end -->
 
 [全部文章 →](https://520wcf.com/posts/)
@@ -44,9 +44,8 @@
 
 ## 开源
 
+- [agent-evals-lab](https://github.com/yll2wcf/agent-evals-lab)：Agent 评估实战，12 个可离线运行的 Python 实验，从黄金数据集、轨迹评分、LLM 裁判校准，到 CI 门禁、成本和线上评估
 - [deepseek-harness-book](https://github.com/yll2wcf/deepseek-harness-book)：《从源码读懂 Agent》，DeepSeek Harness 中文源码分析与实战
-- [YLListView](https://github.com/yll2wcf/YLListView)：仿 iOS 弹簧效果的 Android ListView
-- [wechat-weapp-lifeTools](https://github.com/yll2wcf/wechat-weapp-lifeTools)：微信小程序生活工具集合
 
 ## 关注公众号
 
