@@ -9,7 +9,7 @@
 ## 最近写的
 
 <!-- posts:start -->
-- [七条答对只有一条能验收，Agent 评估到底在评什么](https://520wcf.com/posts/agent-evals-twelve-labs/) · 2026-12-16
+- [学会 Agent 评估的 12 个阶段，我把每一步都做成了实验](https://520wcf.com/posts/agent-evals-twelve-labs/) · 2026-12-16
 - [听完一场 AI Coding 沙龙，我记住了两部手机](https://520wcf.com/posts/after-ai-writes-the-code/) · 2026-12-14
 - [AI 写的东西你越来越挑不出错，这才是最该慌的事](https://520wcf.com/posts/cannot-find-ai-mistakes/) · 2026-11-24
 - [四十个人的项目，现在四个人就交付了](https://520wcf.com/posts/forty-people-to-four/) · 2026-11-24
