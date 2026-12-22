@@ -9,12 +9,12 @@
 ## 最近写的
 
 <!-- posts:start -->
+- [FDE 火了一年，很多公司只学会了改岗位名](https://520wcf.com/posts/fde-report-three-lines/) · 2026-12-22
 - [学会 Agent 评估的 12 个阶段，我把每一步都做成了实验](https://520wcf.com/posts/agent-evals-twelve-labs/) · 2026-12-16
 - [听完一场 AI Coding 沙龙，我记住了两部手机](https://520wcf.com/posts/after-ai-writes-the-code/) · 2026-12-14
 - [AI 写的东西你越来越挑不出错，这才是最该慌的事](https://520wcf.com/posts/cannot-find-ai-mistakes/) · 2026-11-24
 - [四十个人的项目，现在四个人就交付了](https://520wcf.com/posts/forty-people-to-four/) · 2026-11-24
 - [拼命学 AI 工具的人，为什么越学越迷茫](https://520wcf.com/posts/learning-ai-tools-more-lost/) · 2026-11-24
-- [被资本捧上天的本体论，说白了就是给 AI 画一张公司地图](https://520wcf.com/posts/palantir-ontology/) · 2026-11-19
 <!-- posts:end -->
 
 [全部文章 →](https://520wcf.com/posts/)
