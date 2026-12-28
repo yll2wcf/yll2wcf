@@ -9,12 +9,12 @@
 ## 最近写的
 
 <!-- posts:start -->
-- [看《持械入宋》总搞不清在哪儿，我干脆做了一套历史地图](https://520wcf.com/posts/shanhe-atlas/) · 2026-12-28
 - [销售额少了200万，AI Agent 能查到哪一步？](https://520wcf.com/posts/agent-sales-drop-2m/) · 2026-12-23
 - [准备 FDE 面试，试着把同一张发票提交两次](https://520wcf.com/posts/fde-interview-duplicate-invoice/) · 2026-12-23
 - [FDE 火了一年，很多公司只学会了改岗位名](https://520wcf.com/posts/fde-report-three-lines/) · 2026-12-22
 - [学会 Agent 评估的 12 个阶段，我把每一步都做成了实验](https://520wcf.com/posts/agent-evals-twelve-labs/) · 2026-12-16
 - [听完一场 AI Coding 沙龙，我记住了两部手机](https://520wcf.com/posts/after-ai-writes-the-code/) · 2026-12-14
+- [AI 写的东西你越来越挑不出错，这才是最该慌的事](https://520wcf.com/posts/cannot-find-ai-mistakes/) · 2026-11-24
 <!-- posts:end -->
 
 [全部文章 →](https://520wcf.com/posts/)
@@ -47,8 +47,6 @@
 - [山河舆图 shanhe-atlas](https://github.com/yll2wcf/shanhe-atlas)：从夏到清 20 期的互动历史地图，能搜古地名、看关隘、对照同一个地方历代叫什么。简体、繁体、英、日、韩五种界面，可离线使用。[在线打开](https://yll2wcf.github.io/shanhe-atlas/) · [English](https://yll2wcf.github.io/shanhe-atlas/?lang=en)
 - [agent-evals-lab](https://github.com/yll2wcf/agent-evals-lab)：Agent 评估实战，12 个可离线运行的 Python 实验，从黄金数据集、轨迹评分、LLM 裁判校准，到 CI 门禁、成本和线上评估
 - [deepseek-harness-book](https://github.com/yll2wcf/deepseek-harness-book)：《从源码读懂 Agent》，DeepSeek Harness 中文源码分析与实战
-
-<a href="https://yll2wcf.github.io/shanhe-atlas/"><img src="assets/shanhe-atlas.jpg" width="720" alt="山河舆图：北宋地图上的秦州"></a>
 
 ## 关注公众号
 
