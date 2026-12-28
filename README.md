@@ -44,7 +44,6 @@
 
 ## 开源
 
-- [山河舆图 shanhe-atlas](https://github.com/yll2wcf/shanhe-atlas)：从夏到清 20 期的互动历史地图，能搜古地名、看关隘、对照同一个地方历代叫什么。简体、繁体、英、日、韩五种界面，可离线使用。[在线打开](https://yll2wcf.github.io/shanhe-atlas/) · [English](https://yll2wcf.github.io/shanhe-atlas/?lang=en)
 - [agent-evals-lab](https://github.com/yll2wcf/agent-evals-lab)：Agent 评估实战，12 个可离线运行的 Python 实验，从黄金数据集、轨迹评分、LLM 裁判校准，到 CI 门禁、成本和线上评估
 - [deepseek-harness-book](https://github.com/yll2wcf/deepseek-harness-book)：《从源码读懂 Agent》，DeepSeek Harness 中文源码分析与实战
 
