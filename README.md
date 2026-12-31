@@ -9,12 +9,12 @@
 ## 最近写的
 
 <!-- posts:start -->
+- [我翻了两家工业 AI 公司的财报，看看这门生意靠什么赚钱](https://520wcf.com/posts/industrial-ai-profit/) · 2026-12-30
 - [两个 AI 助手考试，分高的那个我不敢用](https://520wcf.com/posts/high-score-version/) · 2026-12-29
 - [销售额少了200万，AI Agent 能查到哪一步？](https://520wcf.com/posts/agent-sales-drop-2m/) · 2026-12-23
 - [准备 FDE 面试，试着把同一张发票提交两次](https://520wcf.com/posts/fde-interview-duplicate-invoice/) · 2026-12-23
 - [FDE 火了一年，很多公司只学会了改岗位名](https://520wcf.com/posts/fde-report-three-lines/) · 2026-12-22
 - [学会 Agent 评估的 12 个阶段，我把每一步都做成了实验](https://520wcf.com/posts/agent-evals-twelve-labs/) · 2026-12-16
-- [听完一场 AI Coding 沙龙，我记住了两部手机](https://520wcf.com/posts/after-ai-writes-the-code/) · 2026-12-14
 <!-- posts:end -->
 
 [全部文章 →](https://520wcf.com/posts/)
