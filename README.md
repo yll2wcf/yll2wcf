@@ -44,6 +44,7 @@
 
 ## 开源
 
+- [ai-werewolf](https://github.com/yll2wcf/ai-werewolf)：月夜议会，AI 狼人杀。每个座位接一个不同的大模型，看它们互相欺骗、推理、站边，带语音、字幕和回放
 - [agent-evals-lab](https://github.com/yll2wcf/agent-evals-lab)：Agent 评估实战，12 个可离线运行的 Python 实验，从黄金数据集、轨迹评分、LLM 裁判校准，到 CI 门禁、成本和线上评估
 - [deepseek-harness-book](https://github.com/yll2wcf/deepseek-harness-book)：《从源码读懂 Agent》，DeepSeek Harness 中文源码分析与实战
 
